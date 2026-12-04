@@ -28,7 +28,7 @@ I am Raj Modi, a B.Tech Computer Science student at **SVNIT Surat**, seeking **M
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 🚀 Featured Projects
+## My Featured Projects
 
 - [Acoustic Keystroke Side-Channel](https://github.com/modi02/keystroke-acoustic-ml): reproduced an arXiv attack from scratch (83.9% top-1 over 36 keys), plus a 95.5% whole-word decoder and defense study
 - [LLM App: Chat, RAG & Red-Team](https://github.com/modi02/llm-chat-rag-redteam): streaming chat, citation-grounded RAG built from scratch, and an 11-probe red-team harness
@@ -38,7 +38,7 @@ I am Raj Modi, a B.Tech Computer Science student at **SVNIT Surat**, seeking **M
 
 ## Stats
 
-[![Raj Modi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=modi02&show_icons=true&theme=dark&hide_border=false)](https://github.com/modi02)
+[[Raj Modi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=modi02&show_icons=true&theme=dark&hide_border=false)](https://github.com/modi02)
 
 [![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=modi02&layout=compact&theme=dark&hide_border=false)](https://github.com/modi02)
 
