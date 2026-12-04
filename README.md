@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I am Raj Modi, a B.Tech Computer Science student at **SVNIT Surat**, seeking **ML / AI Roles**. I build machine-learning systems end to end, then stress-test them and explain why they behave the way they do (SHAP, attention maps, red-teaming). I also contribute to Internet Archive's [Open Library](https://github.com/internetarchive/openlibrary), with 3 merged contributions. To see my profile in detail, I recommend looking at my LinkedIn profile.
+I am Raj Modi, a B.Tech Computer Science student, seeking **ML / AI Roles**. I build machine-learning systems end to end, then stress-test them and explain why they behave the way they do (SHAP, attention maps, red-teaming). I also contribute to Internet Archive's [Open Library](https://github.com/internetarchive/openlibrary), with 3 merged contributions. To see my profile in detail, I recommend looking at my LinkedIn profile.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-modi-95b635227)
 [![Gmail](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajmodi2702@gmail.com)
